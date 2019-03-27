@@ -6,4 +6,4 @@ We're using **SASS** to style components. You can `.scss` files in `src`, modify
 
 Read more: http://getbem.com/introduction/
 
-[home](./home.md)
+[home](./Home.md)
