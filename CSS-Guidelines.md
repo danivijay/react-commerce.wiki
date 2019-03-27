@@ -5,5 +5,3 @@ We're using **SASS** to style components. You can `.scss` files in `src`, modify
 # Naming conventions - BEM
 
 Read more: http://getbem.com/introduction/
-
-[home](./Home.md)
