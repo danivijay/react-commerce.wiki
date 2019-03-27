@@ -1,1 +1,1 @@
-- We're using **SASS** to style components. You can `.scss` files in `src`, modify it or add new ones according to the needs. refer: http://getbem.com/introduction/
+- Using **SASS** to style components. You can `.scss` files in `src`, modify it or add new ones according to the needs. refer: http://getbem.com/introduction/
