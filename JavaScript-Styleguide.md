@@ -1,0 +1,2 @@
+- We're using **[Airbnb Style Guide](https://github.com/airbnb/javascript)**. 
+- Using [Prettier](https://prettier.io/) and [ESLint](https://eslint.org/) plugins are highly encouraged.
