@@ -1,6 +1,6 @@
 **JavaScript** is used to program this project.
 
-Here are some other technologies we're using extensively,
+Here are some technologies we're using extensively,
 
 - [ReactJS](https://reactjs.org/)
 - [Appolo GraphQL](https://www.apollographql.com)
